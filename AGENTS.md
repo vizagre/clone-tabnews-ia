@@ -1,92 +1,51 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Clone TabNews IA
 
-## This is NOT the Next.js you know
+## Resumo da Aplicação
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+**clone-tabnews-ia** é uma aplicação web educacional desenvolvida como exemplo prático do curso [curso.dev](https://curso.dev) para implementação e integração com **agentes de IA**.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+## 📋 Descrição
 
-<!-- END:nextjs-agent-rules -->
+Trata-se de um projeto Next.js/React que serve como base para demonstração de como implementar funcionalidades com assistência de agentes de inteligência artificial. É um projeto de exemplo didático para fins de aprendizado e experimentação com tecnologias modernas de IA.
+
+## 🛠️ Stack Tecnológico
+
+- **Framework**: Next.js 16.2.12
+- **Biblioteca UI**: React 19.2.8
+- **React DOM**: 19.2.8
+- **Linguagem**: JavaScript
+- **Estilo**: CSS Global
+
+## 📁 Estrutura do Projeto
+
+```
+clone-tabnews-ia/
+├── app/
+│   ├── layout.js        # Layout raiz da aplicação
+│   ├── page.js          # Página inicial com lista de opções
+│   └── globals.css      # Estilos globais
+├── package.json         # Dependências e scripts
+├── README.md           # Documentação principal
+└── CLAUDE.md           # Este arquivo
+```
+
+## 🚀 Scripts Disponíveis
+
+- `npm run dev` - Inicia o servidor de desenvolvimento
+- `npm run build` - Compila a aplicação para produção
+- `npm start` - Inicia o servidor em modo produção
+
+## 📝 Características
+
+- Interface simples com lista de opções
+- Layout responsivo em português (pt-BR)
+- Integração com agentes de IA (desenvolvimento)
+- Base para experimentação e aprendizado
+
+## 🎯 Propósito
+
+Este projeto é destinado para fins educacionais, servindo como ponto de partida para desenvolvedores que desejam aprender como integrar agentes de IA em aplicações Next.js/React modernos.
 
 ---
 
-## Compatibilidade com Modelos de IA
-
-Esta aplicação foi testada e é compatível com os seguintes modelos de agentes de IA:
-
-### Modelos Claude
-- **Claude 3.5 Sonnet** (Recomendado para este projeto)
-- **Claude 3.5 Haiku** (Lightweight, rápido)
-- **Claude 3 Opus** (High-capability)
-
-### Modelos OpenAI
-- **GPT-4o** (Visão e texto)
-- **GPT-4 Turbo**
-- **GPT-3.5 Turbo**
-
-### Modelos Google
-- **Gemini 2.0 Flash**
-- **Gemini 1.5 Pro**
-- **Gemini 1.5 Flash**
-
-### Modelos Anthropic
-- **Claude 3 Sonnet**
-- **Claude 3 Haiku**
-
-## 🔧 Configuração por Modelo
-
-### Para Claude
-```javascript
-// Configuração padrão recomendada
-const agent = {
-  model: "claude-3-5-sonnet",
-  temperature: 0.7,
-  maxTokens: 2048
-};
-```
-
-### Para GPT-4o
-```javascript
-const agent = {
-  model: "gpt-4o",
-  temperature: 0.7,
-  maxTokens: 2048
-};
-```
-
-### Para Gemini
-```javascript
-const agent = {
-  model: "gemini-2.0-flash",
-  temperature: 0.7,
-  maxTokens: 2048
-};
-```
-
-## ⚙️ Variáveis de Ambiente
-
-Configure as seguintes variáveis para usar diferentes modelos:
-
-```env
-# Anthropic (Claude)
-ANTHROPIC_API_KEY=your_anthropic_key
-
-# OpenAI (GPT)
-OPENAI_API_KEY=your_openai_key
-
-# Google (Gemini)
-GOOGLE_API_KEY=your_google_key
-
-# Modelo padrão
-AI_MODEL=claude-3-5-sonnet
-```
-
-## 📋 Suporte e Recursos
-
-- Para Claude: [Documentação Anthropic](https://docs.anthropic.com)
-- Para GPT: [OpenAI API Docs](https://platform.openai.com/docs)
-- Para Gemini: [Google AI Studio](https://ai.google.dev)
-
----
-
-**Nota**: A compatibilidade pode variar conforme as versões do Next.js 16.2.12 e React 19.2.8 utilizadas.
+**Nota**: Projeto em desenvolvimento como parte do curso.dev
