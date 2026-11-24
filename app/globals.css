@@ -46,6 +46,9 @@ h1 {
 }
 
 .statistics {
+  min-height: 6.75rem;
+  display: grid;
+  place-items: center;
   margin: 2rem 0;
   padding: 1.25rem;
   border-radius: 1rem;
