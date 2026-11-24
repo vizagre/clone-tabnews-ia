@@ -1,17 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   min-height: 100vh;
   margin: 0;
-  display: grid;
-  place-items: center;
-  font-family: sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-family: system-ui, sans-serif;
 }
 
-ul {
-  padding: 0;
-  list-style: none;
+main {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.card {
+  width: min(100%, 38rem);
+  padding: clamp(2rem, 6vw, 4rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+  background: #fff;
+  box-shadow: 0 1rem 3rem rgb(15 23 42 / 8%);
   text-align: center;
 }
 
-li {
-  margin: 0.75rem 0;
+.eyebrow {
+  color: #315dc7;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.description {
+  color: #526078;
+  line-height: 1.7;
+}
+
+.statistics {
+  margin: 2rem 0;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #f3f6fb;
+}
+
+.statistics p {
+  margin: 0;
+}
+
+.statistics strong,
+.statistics span {
+  display: block;
+}
+
+.statistics strong {
+  color: #315dc7;
+  font-size: 2rem;
+}
+
+.statistics span {
+  margin-top: 0.25rem;
+  color: #526078;
+}
+
+a {
+  display: inline-block;
+  padding: 0.8rem 1.25rem;
+  border-radius: 0.6rem;
+  background: #315dc7;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  background: #254aa3;
+}
+
+a:focus-visible {
+  outline: 3px solid #8aacf8;
+  outline-offset: 3px;
 }

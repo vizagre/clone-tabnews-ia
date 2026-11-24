@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Opções",
-  description: "Lista de opções",
+  title: "Em construção",
+  description: "Estamos reconstruindo o portal de conteúdos de tecnologia.",
 };
 
 export default function RootLayout({ children }) {
