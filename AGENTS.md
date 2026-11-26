@@ -12,6 +12,9 @@ A aplicação utiliza Next.js e React, com JavaScript e estilos definidos em CSS
 - `npm run dev`: inicia o servidor de desenvolvimento.
 - `npm run build`: gera a versão de produção.
 - `npm start`: inicia o servidor de produção após a compilação.
+- `npm run lint`: verifica o código com ESLint.
+- `npm run format`: formata o código com Prettier.
+- `npm run format:check`: verifica a formatação sem alterar arquivos.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

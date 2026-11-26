@@ -7,7 +7,9 @@ export default function Celebration() {
   const [confettiModule, setConfettiModule] = useState(null);
 
   useEffect(() => {
-    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const motionPreference = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    );
     let cancelled = false;
 
     function updateDimensions() {
@@ -28,7 +30,10 @@ export default function Celebration() {
           if (!cancelled) setConfettiModule(module);
         })
         .catch((error) => {
-          console.error("Não foi possível carregar a animação de celebração:", error);
+          console.error(
+            "Não foi possível carregar a animação de celebração:",
+            error,
+          );
         });
     };
 

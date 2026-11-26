@@ -16,7 +16,11 @@ async function getPublishedContentTotal() {
     }
 
     const total = response.headers.get("x-pagination-total-rows");
-    if (total === null || !/^\d+$/.test(total) || !Number.isSafeInteger(Number(total))) {
+    if (
+      total === null ||
+      !/^\d+$/.test(total) ||
+      !Number.isSafeInteger(Number(total))
+    ) {
       throw new Error("A API do TabNews não retornou um total válido");
     }
 
@@ -52,8 +56,8 @@ export default function Home() {
         <p className="eyebrow">TabNews</p>
         <h1>Em construção</h1>
         <p className="description">
-          Estamos reconstruindo o portal, em breve você poderá novamente consumir
-          conteúdos relevantes da área de tecnologia
+          Estamos reconstruindo o portal, em breve você poderá novamente
+          consumir conteúdos relevantes da área de tecnologia
         </p>
         <div className="statistics" aria-live="polite">
           <Suspense fallback={<p>Consultando conteúdos publicados…</p>}>
