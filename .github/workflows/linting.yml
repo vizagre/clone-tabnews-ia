@@ -1,4 +1,4 @@
-name: Linting
+name: CI
 
 on:
   pull_request:
@@ -7,8 +7,8 @@ permissions:
   contents: read
 
 jobs:
-  lint-and-format:
-    name: Lint, format, and integration tests
+  lint:
+    name: Lint
     runs-on: ubuntu-latest
 
     steps:
@@ -27,8 +27,42 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
+  format:
+    name: Format
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
       - name: Check Prettier formatting
         run: npm run format:check
+
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
 
       - name: Run production HTTP tests
         run: npm test
