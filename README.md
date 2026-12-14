@@ -29,8 +29,9 @@ Para verificar o projeto manualmente, use `npm run lint` e
 `npx lint-staged` após `git add`.
 
 Use `npm test` para compilar a aplicação, iniciar o servidor de produção
-temporariamente e validar as respostas HTTP da home e de uma rota inexistente.
-O servidor é encerrado automaticamente ao terminar os testes.
+temporariamente em uma porta local disponível e validar as respostas HTTP da
+home e de uma rota inexistente. O servidor é encerrado ao terminar os testes,
+inclusive em caso de falha ou interrupção.
 
 Configuração baseada na documentação oficial do
 [Husky 9.1.7](https://github.com/typicode/husky/blob/v9.1.7/docs/how-to.md#manual-setup)
