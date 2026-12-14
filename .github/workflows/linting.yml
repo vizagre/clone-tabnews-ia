@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   lint-and-format:
-    name: ESLint and Prettier
+    name: Lint, format, and integration tests
     runs-on: ubuntu-latest
 
     steps:
@@ -29,3 +29,6 @@ jobs:
 
       - name: Check Prettier formatting
         run: npm run format:check
+
+      - name: Run production HTTP tests
+        run: npm test

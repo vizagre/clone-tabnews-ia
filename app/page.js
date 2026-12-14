@@ -54,7 +54,7 @@ export default function Home() {
       <Celebration />
       <section className="card">
         <p className="eyebrow">TabNews</p>
-        <h1>Em construção</h1>
+        <h1>Home indisponível</h1>
         <p className="description">
           Estamos reconstruindo o portal, em breve você poderá novamente
           consumir conteúdos relevantes da área de tecnologia

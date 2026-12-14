@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "test": "npm run build && start-server-and-test start http://127.0.0.1:3000 test:integration",
+    "test:integration": "vitest run",
     "lint": "eslint .",
     "format": "prettier --write \"app/**/*.{js,css}\" .prettierrc.json eslint.config.mjs package.json package-lock.json",
     "format:check": "prettier --check \"app/**/*.{js,css}\" .prettierrc.json eslint.config.mjs package.json package-lock.json",
@@ -23,7 +25,9 @@
     "eslint-config-prettier": "^10.1.8",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.1",
+    "start-server-and-test": "^3.0.13",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*.{js,jsx,mjs,cjs}": [
